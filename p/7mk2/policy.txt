@@ -1,14 +1,44 @@
-MEYCIQCIAza/B5b8vY07Bq/CvzXnsrYrRxcY8lxJ2ImTTUvfOQIhALJ/08Q9SUJQQ7R3iZVZYpuORarQrHvNSRblbMQ+agpQ
+MEQCIGpiGV5voEVcKLd2Q6P472TYTLd1PSpOj50gc/9GMjYnAiAZNd7mC/s3rdybLOKupvjVXdAr4FHsC4cx/te0O9BQHg==
 {
  "fmt": 1,
  "brand": "mint",
- "v": 8,
- "ts": 1797175480,
+ "v": 9,
+ "ts": 1797175611,
  "min_build": 0,
  "latest": {
   "build": 15,
   "name": "build 15",
   "url": "https://t.me/android_ttmod"
  },
- "banners": []
+ "banners": [
+  {
+   "id": "off-1-14",
+   "kind": "update",
+   "builds": {
+    "gte": 1,
+    "lt": 15
+   },
+   "every": "launch",
+   "closable": false,
+   "img": "b/466a9ca95124ca7892625ad44b0a00f3b948d24bb239af2f6493ff4855443f26.webp",
+   "sha256": "466a9ca95124ca7892625ad44b0a00f3b948d24bb239af2f6493ff4855443f26",
+   "title": {
+    "ru": "Вышла новая версия MintTok",
+    "en": "A new version of MintTok is out"
+   },
+   "text": {
+    "ru": "Обновите сборку в канале.",
+    "en": "Update the build from the channel."
+   },
+   "button": {
+    "ru": "Обновить сейчас",
+    "en": "Update now"
+   },
+   "close": {
+    "ru": "Позже",
+    "en": "Later"
+   },
+   "url": "https://t.me/android_ttmod"
+  }
+ ]
 }
