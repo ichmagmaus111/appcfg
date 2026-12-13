@@ -1,13 +1,13 @@
-MEUCIHqhvwxHdABZXToKwdiI9jiNRLdZ54Y2/FyUGuQyv3RbAiEAnF1QyIIS0sgeehmecaomLQ7Jy+CU+ybFd44i91dL870=
+MEYCIQCIAza/B5b8vY07Bq/CvzXnsrYrRxcY8lxJ2ImTTUvfOQIhALJ/08Q9SUJQQ7R3iZVZYpuORarQrHvNSRblbMQ+agpQ
 {
  "fmt": 1,
  "brand": "mint",
- "v": 7,
- "ts": 1791995399,
+ "v": 8,
+ "ts": 1797175480,
  "min_build": 0,
  "latest": {
-  "build": 2,
-  "name": "build 2",
+  "build": 15,
+  "name": "build 15",
   "url": "https://t.me/android_ttmod"
  },
  "banners": []
