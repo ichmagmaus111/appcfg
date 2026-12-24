@@ -1,9 +1,9 @@
-MEYCIQD5bDgPEpmGAwGRW8raXVJVlzaQM+aOn/FIRP2tDXYRWQIhAMr/OqTidZBo8Z1kN9X41a86GA1/cfniIAHwVP10vid5
+MEYCIQDRm6tfkP7RY26dxFlna771sGgtDc+bOGkPI3H5xSe1mwIhAPvY+oV8xMpxvVmUvC1/TqyrDk2BLNdqE69ugN3X/oFc
 {
  "fmt": 1,
  "brand": "black",
- "v": 5,
- "ts": 1798119477,
+ "v": 6,
+ "ts": 1798119933,
  "min_build": 0,
  "latest": {
   "build": 16,
@@ -12,16 +12,16 @@ MEYCIQD5bDgPEpmGAwGRW8raXVJVlzaQM+aOn/FIRP2tDXYRWQIhAMr/OqTidZBo8Z1kN9X41a86GA1/
  },
  "banners": [
   {
-   "id": "off-1-15",
+   "id": "off-2-15",
    "kind": "update",
    "builds": {
-    "gte": 1,
+    "gte": 2,
     "lt": 16
    },
    "every": "launch",
    "closable": false,
-   "img": "b/d8743ce9f93e283010a007a97bb510f9fc830d66384d23c1788bd126c591a875.webp",
-   "sha256": "d8743ce9f93e283010a007a97bb510f9fc830d66384d23c1788bd126c591a875",
+   "img": "b/6188d988b67d509cf232f96535f088dc0cc1c0de9ef11f49b28652fb6d8a6a05.webp",
+   "sha256": "6188d988b67d509cf232f96535f088dc0cc1c0de9ef11f49b28652fb6d8a6a05",
    "title": {
     "ru": "Вышла новая версия BlackTok",
     "en": "A new version of BlackTok is out"
