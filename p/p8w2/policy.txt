@@ -1,9 +1,14 @@
-MEUCIDWo1VXRT3H0cQJF1ZNWoLJF0AbOx0FP17RtqroByEENAiEAlNotBtTXdDj8ynJdY5ZRFhcDnsrE5sNZM3fovPcJDOs=
+MEYCIQDGvvp4CQ4WZZdH9QVpsbWPsPooIZq1fUvUFiI9EBH4tAIhAINhcUF/1GolVXoPPkX505yG9X3aAP2EfE8iiC8V6RvZ
 {
  "fmt": 1,
  "brand": "black",
- "v": 3,
- "ts": 1792235656,
+ "v": 4,
+ "ts": 1798119441,
  "min_build": 0,
+ "latest": {
+  "build": 16,
+  "name": "build 16",
+  "url": "https://t.me/ttanmod"
+ },
  "banners": []
 }
