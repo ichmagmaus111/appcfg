@@ -1,9 +1,9 @@
-MEYCIQDRm6tfkP7RY26dxFlna771sGgtDc+bOGkPI3H5xSe1mwIhAPvY+oV8xMpxvVmUvC1/TqyrDk2BLNdqE69ugN3X/oFc
+MEUCICg6VPPO2QTcGeA3bTxPp0O2ejiV/nB094aRBSEBC/UeAiEAgAjo1mNj6/eigGTGgTGtHODMm3mOsXHRPJkjJsMrsMo=
 {
  "fmt": 1,
  "brand": "black",
- "v": 6,
- "ts": 1798119933,
+ "v": 7,
+ "ts": 1798119982,
  "min_build": 0,
  "latest": {
   "build": 16,
@@ -12,10 +12,10 @@ MEYCIQDRm6tfkP7RY26dxFlna771sGgtDc+bOGkPI3H5xSe1mwIhAPvY+oV8xMpxvVmUvC1/TqyrDk2B
  },
  "banners": [
   {
-   "id": "off-2-15",
+   "id": "off-1-15",
    "kind": "update",
    "builds": {
-    "gte": 2,
+    "gte": 1,
     "lt": 16
    },
    "every": "launch",
