@@ -1,14 +1,44 @@
-MEYCIQDGvvp4CQ4WZZdH9QVpsbWPsPooIZq1fUvUFiI9EBH4tAIhAINhcUF/1GolVXoPPkX505yG9X3aAP2EfE8iiC8V6RvZ
+MEYCIQD5bDgPEpmGAwGRW8raXVJVlzaQM+aOn/FIRP2tDXYRWQIhAMr/OqTidZBo8Z1kN9X41a86GA1/cfniIAHwVP10vid5
 {
  "fmt": 1,
  "brand": "black",
- "v": 4,
- "ts": 1798119441,
+ "v": 5,
+ "ts": 1798119477,
  "min_build": 0,
  "latest": {
   "build": 16,
   "name": "build 16",
   "url": "https://t.me/ttanmod"
  },
- "banners": []
+ "banners": [
+  {
+   "id": "off-1-15",
+   "kind": "update",
+   "builds": {
+    "gte": 1,
+    "lt": 16
+   },
+   "every": "launch",
+   "closable": false,
+   "img": "b/d8743ce9f93e283010a007a97bb510f9fc830d66384d23c1788bd126c591a875.webp",
+   "sha256": "d8743ce9f93e283010a007a97bb510f9fc830d66384d23c1788bd126c591a875",
+   "title": {
+    "ru": "Вышла новая версия BlackTok",
+    "en": "A new version of BlackTok is out"
+   },
+   "text": {
+    "ru": "Обновите сборку в канале.",
+    "en": "Update the build from the channel."
+   },
+   "button": {
+    "ru": "Обновить сейчас",
+    "en": "Update now"
+   },
+   "close": {
+    "ru": "Позже",
+    "en": "Later"
+   },
+   "url": "https://t.me/ttanmod"
+  }
+ ]
 }
