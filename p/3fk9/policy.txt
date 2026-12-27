@@ -1,10 +1,15 @@
-MEUCIH0QfbdBm6MWnRoqVhTt1IpX6LZDdQiLoChm808tYoWOAiEAunU5Gzk/FHA4UusNMbMXp9lqKqtq/ShlzcTS8m7o+7g=
+MEQCIBMu7sP+5uAA45uXI/83+F6YI5BVev9iAS7qehWmA+yZAiAEqexbduPMek8dTJ1anMKxY3LeCFT1gGk0RDmtXLOSJg==
 {
  "fmt": 1,
  "brand": "extra",
- "v": 2,
- "ts": 1798384486,
+ "v": 3,
+ "ts": 1798384537,
  "min_build": 0,
+ "latest": {
+  "build": 15,
+  "name": "build 15",
+  "url": "https://t.me/tiktokextra"
+ },
  "banners": [
   {
    "id": "off-1-14",
