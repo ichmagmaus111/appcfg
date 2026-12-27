@@ -1,9 +1,39 @@
-MEUCIArgZ2wpvwjLkeXhpoaM2TYTvk3DWqQIdLAeHmfqSiDPAiEAtmOpzJALLYoFrshqFAVDMV+11qZIQgt7EJbf4Nim6Xk=
+MEUCIH0QfbdBm6MWnRoqVhTt1IpX6LZDdQiLoChm808tYoWOAiEAunU5Gzk/FHA4UusNMbMXp9lqKqtq/ShlzcTS8m7o+7g=
 {
  "fmt": 1,
  "brand": "extra",
- "v": 1,
- "ts": 1791915046,
+ "v": 2,
+ "ts": 1798384486,
  "min_build": 0,
- "banners": []
+ "banners": [
+  {
+   "id": "off-1-14",
+   "kind": "update",
+   "builds": {
+    "gte": 1,
+    "lt": 15
+   },
+   "every": "launch",
+   "closable": false,
+   "img": "b/2550a851e3f7698e6d5833c03e0de4468a289355624f57da210f2e6d6a3c3409.webp",
+   "sha256": "2550a851e3f7698e6d5833c03e0de4468a289355624f57da210f2e6d6a3c3409",
+   "title": {
+    "ru": "Вышла новая версия ExtraTok",
+    "en": "A new version of ExtraTok is out"
+   },
+   "text": {
+    "ru": "Обновите сборку в канале.",
+    "en": "Update the build from the channel."
+   },
+   "button": {
+    "ru": "Обновить сейчас",
+    "en": "Update now"
+   },
+   "close": {
+    "ru": "Позже",
+    "en": "Later"
+   },
+   "url": "https://t.me/tiktokextra"
+  }
+ ]
 }
